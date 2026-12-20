@@ -1,0 +1,26 @@
+# Auto-detect text files and normalize line endings to LF in the repository
+* text=auto eol=lf
+
+# Embedded C/C++ & Arduino source files
+*.ino text eol=lf
+*.cpp text eol=lf
+*.c   text eol=lf
+*.h   text eol=lf
+*.hpp text eol=lf
+
+# Documentation & config
+*.md  text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
+
+# Binary assets (do not alter bytes)
+*.stl binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.rar binary

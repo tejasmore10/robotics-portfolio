@@ -1,0 +1,51 @@
+# Local backups (never push raw unstructured snapshots to GitHub)
+_backup_original/
+_backup_*/
+*.bak
+*.orig
+
+# Secrets & local Wi-Fi credentials
+secrets.h
+**/secrets.h
+.env
+*.env
+*.pem
+*.key
+
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+*.d
+*.eep
+*.lss
+*.sym
+
+# Archived / vendored library bundles (see third_party/DEPENDENCIES.md)
+*.zip
+*.rar
+*.7z
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Python / misc tooling cache
+__pycache__/
+*.pyc
+.pytest_cache/
